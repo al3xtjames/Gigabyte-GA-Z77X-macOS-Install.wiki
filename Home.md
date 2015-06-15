@@ -1,4 +1,8 @@
-Welcome to the Gigabyte-GA-Z77X-DSDT-Patch wiki. Follow these steps to install OS X.
+Welcome to the Gigabyte-GA-Z77X-DSDT-Patch wiki. The following boards are supported by the GA-Z77X post installation script:
+ - GA-Z77X-D3H
+ - GA-Z77X-UD5H
+
+Once you confirm your board is supported, follow these steps to install OS X.
 
 **[1. UEFI Configuration](https://github.com/theracermaster/Gigabyte-GA-Z77X-DSDT-Patch/wiki/1.-UEFI-Configuration)**
 
