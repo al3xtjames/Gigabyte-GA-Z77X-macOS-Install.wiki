@@ -11,3 +11,5 @@ Once you confirm your board is supported, follow these steps to install OS X.
 **[3. Post Installation](https://github.com/theracermaster/Gigabyte-GA-Z77X-DSDT-Patch/wiki/3.-Post-Installation)**
 
 Make sure that you pay attention to all of the steps in the wiki articles - they are crucial if you would like to get everything working properly.
+
+If your board is not supported by the script and you would like to help me add support, please create an issue and attach an [IORegistryExplorer](https://github.com/toleda/audio_ALCInjection/blob/master/IORegistryExplorer_v2.1.zip?raw=true) dump.
