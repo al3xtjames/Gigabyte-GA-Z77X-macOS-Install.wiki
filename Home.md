@@ -2,7 +2,7 @@ Welcome to the Gigabyte-GA-Z77X-DSDT-Patch wiki. The following motherboards are 
  - GA-Z77X-UD5H (recommended UEFI version: [F16g beta mod](https://transfer.sh/rdAzj/ga-z77x-ud5h.f16g.mod.rom))
  - GA-Z77X-UP5 TH
 
-Once you confirm your board is supported, follow these steps to install OS X.
+Once you confirm your motherboard is supported, follow these steps to install OS X.
 
 **[1. UEFI Configuration](https://github.com/theracermaster/Gigabyte-GA-Z77X-DSDT-Patch/wiki/1.-UEFI-Configuration)**
 
@@ -12,4 +12,4 @@ Once you confirm your board is supported, follow these steps to install OS X.
 
 Make sure that you pay attention to all of the steps in the wiki articles - they are crucial if you would like to get everything working properly.
 
-If your board is not supported by the script and you would like to help me add support, please create an issue and attach an [IORegistryExplorer](https://github.com/toleda/audio_ALCInjection/blob/master/IORegistryExplorer_v2.1.zip?raw=true) dump.
+If your motherboard is not supported by the script and you would like to help me add support, please create an issue and attach an [IORegistryExplorer](https://github.com/toleda/audio_ALCInjection/blob/master/IORegistryExplorer_v2.1.zip?raw=true) dump.
