@@ -1,6 +1,6 @@
-Welcome to the Gigabyte-GA-Z77X-DSDT-Patch wiki. The following boards are supported by the GA-Z77X post installation script:
- - GA-Z77X-D3H (recommended UEFI version: [F18k beta](http://www.mediafire.com/download/5i075m0l9555eui/Z77XD3H.18k.7z))
+Welcome to the Gigabyte-GA-Z77X-DSDT-Patch wiki. The following motherboards are supported by the GA-Z77X post installation script:
  - GA-Z77X-UD5H (recommended UEFI version: [F16g beta mod](https://transfer.sh/rdAzj/ga-z77x-ud5h.f16g.mod.rom))
+ - GA-Z77X-UP5 TH
 
 Once you confirm your board is supported, follow these steps to install OS X.
 
