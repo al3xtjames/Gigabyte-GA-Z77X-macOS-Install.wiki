@@ -17,4 +17,8 @@ Once you confirm your motherboard is supported, follow these steps to install OS
 
 Make sure that you pay attention to all of the steps in the wiki articles - they are crucial if you would like to get everything working properly.
 
-If your motherboard is not supported by the script and you would like to help me add support, please create an issue and attach an [IORegistryExplorer](https://github.com/toleda/audio_ALCInjection/blob/master/IORegistryExplorer_v2.1.zip?raw=true) dump.
+If your motherboard is not supported by the script and you would like to help me add support, please create an issue and attach an [IORegistryExplorer](https://github.com/toleda/audio_ALCInjection/blob/master/IORegistryExplorer_v2.1.zip?raw=true) dump. I am looking for IOReg dumps from the following motherboards:
+- GA-Z77X-D3H
+- GA-Z77X-UD4H
+- GA-Z77X-UD4 TH
+- GA-Z77X-UP7
