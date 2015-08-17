@@ -1,9 +1,9 @@
 Welcome to the Gigabyte-GA-Z77X-DSDT-Patch wiki. The following motherboards are supported by the GA-Z77X post installation script:
-- GA-Z77X-D3H (recommended UEFI version: [F18k beta mod]())
-- GA-Z77X-UD3H (recommended UEFI version: [F20e beta mod]())
-- GA-Z77X-UD5H (recommended UEFI version: [F16g beta mod]())
-- GA-Z77X-UP5 TH (recommended UEFI version: [F12 beta mod]())
-- GA-Z77X-UP7 (recommended UEFI version: [F7a beta mod]())
+- GA-Z77X-D3H (recommended UEFI version: [F18k beta mod*]())
+- GA-Z77X-UD3H (recommended UEFI version: [F20e beta mod*]())
+- GA-Z77X-UD5H (recommended UEFI version: [F16g beta mod*]())
+- GA-Z77X-UP5 TH (recommended UEFI version: [F12 beta mod*]())
+- GA-Z77X-UP7 (recommended UEFI version: [F7a beta mod*]())
 
 _*Note: Modded UEFI images will be uploaded soon._
 
