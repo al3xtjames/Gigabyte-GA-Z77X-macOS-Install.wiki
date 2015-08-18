@@ -5,7 +5,7 @@ Welcome to the Gigabyte-GA-Z77X-DSDT-Patch wiki. The following motherboards are 
 - GA-Z77X-UP5 TH (recommended UEFI version: [F12 beta mod*]())
 - GA-Z77X-UP7 (recommended UEFI version: [F7a beta mod*]())
 
-_*Note: Modded UEFI images will be uploaded soon._
+_*Note: Modded UEFI images will be uploaded soon. Stock UEFI firmware will work fine._
 
 Once you confirm your motherboard is supported, follow these steps to install OS X.
 
