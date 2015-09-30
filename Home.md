@@ -24,5 +24,3 @@ If your motherboard is not supported by the script and you would like to help me
 - GA-Z77X-UD4H
 - GA-Z77X-UD4 TH
 - GA-Z77X-UP7
-
-I am also looking for information on the status of Thunderbolt working; I don't own any Thunderbolt devices or a motherboard with Thunderbolt, so I am unable to test if Thunderbolt is working properly with the custom SSDTs.
