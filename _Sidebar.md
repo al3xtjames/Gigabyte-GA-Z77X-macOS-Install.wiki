@@ -1,4 +1,4 @@
-- [Home](https://github.com/theracermaster/Gigabyte-GA-Z77X-macOS-Install/wiki)
-- [UEFI Configuration](https://github.com/theracermaster/Gigabyte-GA-Z77X-macOS-Install/wiki/UEFI-Configuration)
+- [Home](wiki)
+- [UEFI Configuration](wiki/UEFI-Configuration)
 - [Installing macOS]()
 - [Post-Installation]()
