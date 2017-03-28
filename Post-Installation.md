@@ -1,0 +1,13 @@
+### Running the GA-Z77X.sh script
+After going through the macOS setup process, open Terminal and `cd` to the copied repo folder (on the USB disk). Run the script with the `--install` argument.
+
+[![asciicast](https://asciinema.org/a/87uhq6m3a1psud8pzrhtczs4u.png)](https://asciinema.org/a/87uhq6m3a1psud8pzrhtczs4u)
+
+Reboot, and you should now have a working macOS install.
+
+### Updating Clover/kexts/etc.
+As updates for Clover/kexts/config.plist release, they will be added to the repo. To upgrade an existing install, run the script with the `--update` argument. An upgrade will reinstall Clover, kexts, and EFI drivers. It will also recompile the DSDT and update config.plist; ACPI, Boot, Devices, KernelAndKextPatches, and SystemParameters will be replaced in config.plist.
+
+### Manual configuration
+#### HDA layout ID
+On motherboards with Realtek audio codecs, layout ID 3 enables HDMI audio for Intel HD Graphics 3000/4000. However, this removes support for analog surround sound. If you are not using Intel HD Graphics 3000/4000 and would like to enable analog surround sound, you can change the layout ID in config.plist to a different value. See [the AppleALC wiki](https://github.com/vit9696/AppleALC/wiki/Supported-codecs) for more information on layout ID values.
