@@ -15,7 +15,7 @@ Each supported motherboard has a stripped DSDT in the [hack-acpi](https://github
 The GA-Z77X.sh script generates a SSDT for CPU power management using Pike R. Alpha's [ssdtPRGen.sh](https://github.com/Piker-Alpha/ssdtPRGen.sh) script. The GA-Z77X.sh detects if your CPU is overclocked, and uses the maximum Turbo Boost frequency when generating the CPU PM SSDT. XNU CPU Power Management is also enabled by the SSDT (with an accompanying kernel patch, under `KernelToPatch` in config.plist).
 
 ### Clover
-My personal fork of [Clover](https://github.com/theracermaster/Clover) (which contains some additional patches) is used in this repo.
+My personal fork of [Clover](https://github.com/theracermaster/Clover) (which contains some additional patches) is used in this repo. Clover graphics device property injection is not used (this is handled by the DSDT).
 
 ### Kernel
 The kernel is patched (in config.plist) to enable XNU CPU Power Management on Sandy Bridge and Ivy Bridge processors, instead of using AppleIntelCPUPowerManagement.kext. Sandy Bridge support is not fully tested and may cause panics - please report feedback.
