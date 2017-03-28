@@ -1,7 +1,9 @@
+### Formatting the USB disk
 Using an existing install of macOS (on a Mac, Hackintosh, or virtual machine), download macOS Sierra from the App Store. Use Disk Utility to format the target USB drive as Mac OS X Extended (Journaled) with the GUID Partition Map, and name the drive "MacInstall". **Make sure there are no other drives with this name, as they will be wiped by `createinstallmedia`.**
 
 ![Disk Utility screenshot](https://i.imgur.com/GPAWOem.png)
 
+### Copying the macOS installer files to the USB disk
 Use `createinstallmedia` to copy the installer files to the target USB disk:
 ```
 $ sudo "/Applications/Install macOS Sierra.app/Contents/Resources/createinstallmedia" --volume /Volumes/MacInstall --applicationpath "/Applications/Install macOS Sierra.app" --nointeraction
@@ -13,6 +15,8 @@ Making disk bootable…
 Copying boot files…
 Copy complete.
 Done.
+
+### Installing Clover to the USB disk
 ```
 Clone the repo and run `tools/mkusb` to install Clover to the USB disk's EFI system partition.
 ```
