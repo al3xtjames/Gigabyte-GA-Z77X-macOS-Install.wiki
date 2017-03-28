@@ -5,7 +5,7 @@ After going through the macOS setup process, open Terminal and `cd` to the copie
 
 Reboot, and you should now have a working macOS install.
 
-### Updating Clover/kexts
+### Updating using the GA-Z77X.sh script
 When updates for Clover/kexts/config.plist are released, they will be added to the repo. To upgrade an existing install, run the script with the `--update` argument. An upgrade will reinstall Clover, kexts, and EFI drivers. It will also recompile the DSDT and update config.plist; the `ACPI`, `Boot`, `Devices`, `KernelAndKextPatches`, and `SystemParameters` sections in config.plist will be replaced. A copy of your current EFI folder (on the EFI system partition) will be backed up to the `backups` directory in the cloned repo folder.
 
 [![asciicast](https://asciinema.org/a/5dog8lchenox9a5hgdnve8cmm.png)](https://asciinema.org/a/5dog8lchenox9a5hgdnve8cmm)
