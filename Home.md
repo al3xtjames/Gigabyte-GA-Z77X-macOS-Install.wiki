@@ -3,7 +3,7 @@ Welcome to the Gigabyte-GA-Z77X-DSDT-Patch wiki. The following motherboards are 
  - GA-Z77X-D3H
  - GA-Z77X-UD3H
  - GA-Z77X-UP4 TH
- - GA-Z77X-UD5H
+ - GA-Z77X-UD5H (-WB WIFI)
  - GA-Z77X-UP5 TH
 
 It is recommended that you flash the latest UEFI revision for your motherboard. Once you confirm your motherboard is supported, read [UEFI Configuration](UEFI-Configuration), [Installing macOS](Installing-macOS), and [Post Installation](Post-Installation) in the sidebar.
