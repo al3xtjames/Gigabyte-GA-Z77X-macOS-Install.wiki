@@ -11,7 +11,7 @@ The GA-Z77X.sh script generates a SSDT for CPU power management using Pike R. Al
 My personal fork of [Clover](https://github.com/theracermaster/Clover) (which contains some additional patches) is used in this repo. Clover graphics device property injection is not used (this is handled by the DSDT).
 
 ### Kernel
-The kernel is patched (in config.plist) to enable XNU CPU Power Management on Sandy Bridge and Ivy Bridge processors, instead of using AppleIntelCPUPowerManagement.kext. Sandy Bridge support is not fully tested and may cause panics - please report feedback.
+[The kernel is patched (in config.plist) to enable XNU CPU Power Management on Sandy Bridge and Ivy Bridge processors](https://pikeralpha.wordpress.com/2016/07/26/xcpm-for-unsupported-processor/), instead of using AppleIntelCPUPowerManagement.kext. Sandy Bridge support is not fully tested and may cause panics - please report feedback.
 
 ### Kexts
  - [**AppleALC**](https://github.com/vit9696/AppleALC) is a patcher by [vit9696](https://github.com/vit9696) that enables support for non-native audio codecs (such as the Realtek and VIA codecs found on Gigabyte Z77 motherboards).
