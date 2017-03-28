@@ -14,6 +14,9 @@ Each supported motherboard has a stripped DSDT in the [hack-acpi](https://github
 #### SSDT
 The GA-Z77X.sh script generates a SSDT for CPU power management using Pike R. Alpha's [ssdtPRGen.sh](https://github.com/Piker-Alpha/ssdtPRGen.sh) script. The GA-Z77X.sh detects if your CPU is overclocked, and uses the maximum Turbo Boost frequency when generating the CPU PM SSDT. XNU CPU Power Management is also enabled by the SSDT (with an accompanying kernel patch, under `KernelToPatch` in config.plist).
 
+### Clover
+My personal fork of [Clover](https://github.com/theracermaster/Clover) (with some additional patches) is used in this repo.
+
 ### Kexts
  - [**AppleALC**](https://github.com/vit9696/AppleALC) is a patcher by [vit9696](https://github.com/vit9696) that enables support for non-native audio codecs (such as the Realtek and VIA codecs found on Gigabyte Z77 motherboards).
  - [**AtherosE2200Ethernet**](https://github.com/Mieze/AtherosE2200Ethernet) by [Mieze](https://github.com/Mieze) is a macOS port of the Linux `alx` driver, supporting the Qualcomm Atheros AR8161 NIC found on some Gigabyte Z77 motherboards.
