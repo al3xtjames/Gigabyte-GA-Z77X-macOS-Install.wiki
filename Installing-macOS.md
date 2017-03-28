@@ -16,8 +16,9 @@ Copying boot files…
 Copy complete.
 Done.
 
-### Installing Clover to the USB disk
 ```
+
+### Installing Clover to the USB disk
 Clone the repo and run `tools/mkusb` to install Clover to the USB disk's EFI system partition.
 ```
 $ git clone --recursive https://github.com/theracermaster/Gigabyte-GA-Z77X-macOS-Install && cd Gigabyte-GA-Z77X-macOS-Install
