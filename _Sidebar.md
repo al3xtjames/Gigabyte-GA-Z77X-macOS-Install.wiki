@@ -1,4 +1,4 @@
 - [Home](wiki)
 - [UEFI Configuration](wiki/UEFI-Configuration)
-- [Installing macOS]()
-- [Post-Installation]()
+- [Installing macOS](wiki/Installing-macOS)
+- [Post-Installation](wiki/Post-Installation)
