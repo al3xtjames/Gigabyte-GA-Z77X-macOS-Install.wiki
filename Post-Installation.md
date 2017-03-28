@@ -10,4 +10,4 @@ As updates for Clover/kexts/config.plist release, they will be added to the repo
 
 ### Manual configuration
 #### HDA layout ID
-On motherboards with Realtek audio codecs, layout ID 3 enables HDMI audio for Intel HD Graphics 3000/4000. However, this removes support for analog surround sound. If you are not using Intel HD Graphics 3000/4000 and would like to enable analog surround sound, you can change the layout ID in config.plist to a different value. See [the AppleALC wiki](https://github.com/vit9696/AppleALC/wiki/Supported-codecs) for more information on layout ID values.
+On motherboards with Realtek audio codecs, layout ID 3 enables HDMI audio for Intel HD Graphics 3000/4000. However, this removes support for analog surround sound. If you are not using Intel HD Graphics 3000/4000 and would like to enable analog surround sound, you can change the layout ID in config.plist to a different value (such as 1 or 2). See [the AppleALC wiki](https://github.com/vit9696/AppleALC/wiki/Supported-codecs) for more information on layout ID values.
