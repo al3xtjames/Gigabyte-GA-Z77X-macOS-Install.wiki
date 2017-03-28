@@ -1,5 +1,5 @@
 - [Home](home)
-- [Repo information](Repo-information)
+- [Repo Information](Repo-Information)
 - [UEFI Configuration](UEFI-Configuration)
 - [Installing macOS](Installing-macOS)
 - [Post Installation](Post-Installation)
