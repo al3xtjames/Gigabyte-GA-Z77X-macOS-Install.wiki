@@ -34,8 +34,5 @@ The kernel is patched (in config.plist) to enable XNU CPU Power Management on Sa
  - [**RealtekRTL8111**](https://github.com/Mieze/RTL8111_driver_for_OS_X) by [Mieze](https://github.com/Mieze) is a macOS port of the Realtek Linux driver, supporting the Realtek RTL8168/RTL8111 NIC found on found on some Gigabyte Z77 motherboards.
  - [**Shiki**](https://github.com/vit9696/Shiki) by [vit9696](https://github.com/vit9696) patches certain processes/frameworks to enable DRM playback.
 
-### Additional support
-If your motherboard is not supported by the script and you would like to help me add support, please create an issue and attach an [IORegistryExplorer](https://github.com/toleda/audio_ALCInjection/blob/master/IORegistryExplorer_v2.1.zip?raw=true) dump. I am looking for IOReg dumps from the following motherboards:
-- GA-Z77X-UD4H
-- GA-Z77X-UD4 TH
-- GA-Z77X-UP7
+### Adding support for additional motherboards
+If your motherboard is not supported by the script and you would like to help me add support, please create an issue and attach an [IORegistryExplorer](https://github.com/toleda/audio_ALCInjection/blob/master/IORegistryExplorer_v2.1.zip?raw=true) dump.
