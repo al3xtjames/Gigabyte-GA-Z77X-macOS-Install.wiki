@@ -6,7 +6,7 @@ After going through the macOS setup process, open Terminal and `cd` to the copie
 Reboot, and you should now have a working macOS install.
 
 ### Updating Clover/kexts
-As updates for Clover/kexts/config.plist release, they will be added to the repo. To upgrade an existing install, run the script with the `--update` argument. An upgrade will reinstall Clover, kexts, and EFI drivers. It will also recompile the DSDT and update config.plist; the `ACPI`, `Boot`, `Devices`, `KernelAndKextPatches`, and `SystemParameters` sections in config.plist will be replaced.
+When updates for Clover/kexts/config.plist are released, they will be added to the repo. To upgrade an existing install, run the script with the `--update` argument. An upgrade will reinstall Clover, kexts, and EFI drivers. It will also recompile the DSDT and update config.plist; the `ACPI`, `Boot`, `Devices`, `KernelAndKextPatches`, and `SystemParameters` sections in config.plist will be replaced.
 
 [![asciicast](https://asciinema.org/a/85n1vi2p8r1u3o8fxfvxm6y8a.png)](https://asciinema.org/a/85n1vi2p8r1u3o8fxfvxm6y8a)
 
