@@ -1,4 +1,4 @@
 - [Home](home)
 - [UEFI Configuration](UEFI-Configuration)
 - [Installing macOS](Installing-macOS)
-- [Post-Installation](Post-Installation)
+- [Post Installation](Post-Installation)
