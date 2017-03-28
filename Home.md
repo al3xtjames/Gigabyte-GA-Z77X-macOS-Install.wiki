@@ -17,6 +17,9 @@ The GA-Z77X.sh script generates a SSDT for CPU power management using Pike R. Al
 ### Clover
 My personal fork of [Clover](https://github.com/theracermaster/Clover) (which contains some additional patches) is used in this repo.
 
+### Kernel
+The kernel is patched (in config.plist) to enable XNU CPU Power Management on Sandy Bridge and Ivy Bridge processors, instead of using AppleIntelCPUPowerManagement.kext. Sandy Bridge support is not fully tested and may cause panics - please report feedback.
+
 ### Kexts
  - [**AppleALC**](https://github.com/vit9696/AppleALC) is a patcher by [vit9696](https://github.com/vit9696) that enables support for non-native audio codecs (such as the Realtek and VIA codecs found on Gigabyte Z77 motherboards).
  - [**AtherosE2200Ethernet**](https://github.com/Mieze/AtherosE2200Ethernet) by [Mieze](https://github.com/Mieze) is a macOS port of the Linux `alx` driver, supporting the Qualcomm Atheros AR8161 NIC found on some Gigabyte Z77 motherboards.
