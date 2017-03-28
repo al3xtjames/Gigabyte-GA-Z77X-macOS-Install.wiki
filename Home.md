@@ -1,26 +1,29 @@
 Welcome to the Gigabyte-GA-Z77X-DSDT-Patch wiki. The following motherboards are supported by the GA-Z77X post installation script:
-- GA-B75M-D3H (recommended UEFI version: [F15]())
-- GA-Z77X-D3H (recommended UEFI version: [F18k beta mod*]())
-- GA-Z77X-UD3H (recommended UEFI version: [F20e beta mod*]())
-- GA-Z77X-UD4H (recommended UEFI version: [F3a beta mod*]())
-- GA-Z77X-UD5H (recommended UEFI version: [F16g beta mod*]())
-- GA-Z77X-UP5 TH (recommended UEFI version: [F12 beta mod*]())
-- GA-Z77X-UP7 (recommended UEFI version: [F7a beta mod*]())
+ - GA-Z77X-D3H
+ - GA-Z77X-UD3H
+ - GA-Z77X-UD5H
+ - GA-Z77X-UP5 TH
 
-_*Note: Modded UEFI images will be uploaded soon. Stock UEFI firmware will work fine._
+It is recommended that you flash the latest UEFI revision for your motherboard.
 
-Once you confirm your motherboard is supported, follow these steps to install OS X.
+Once you confirm your motherboard is supported, read each page in the sidebar to install macOS.
 
-**[1. UEFI Configuration](https://github.com/theracermaster/Gigabyte-GA-Z77X-DSDT-Patch/wiki/1.-UEFI-Configuration)**
+Below is an explanation of how the script works, and what kexts/etc are used.
 
-**[2. Creating an OS X Installer USB](https://github.com/theracermaster/Gigabyte-GA-Z77X-DSDT-Patch/wiki/2.-Creating-an-OS-X-Installer-USB)**
+### ACPI
+#### DSDT
+Each supported motherboard has a stripped DSDT in the [hack-acpi](https://github.com/theracermaster/hack-acpi) repo. These DSDTs are stripped to be minimal (~6 KiB) and contain device property injection for IGPUs, PCIe GPUs, and HDMI audio. The DSDT is compiled and copied to the appropriate folder on the EFI system partition by the GA-Z77X.sh script.
 
-**[3. Post Installation](https://github.com/theracermaster/Gigabyte-GA-Z77X-DSDT-Patch/wiki/3.-Post-Installation)**
+#### SSDT
+The GA-Z77X.sh script generates a SSDT for CPU power management using Pike R. Alpha's [ssdtPRGen.sh](https://github.com/Piker-Alpha/ssdtPRGen.sh) script. The GA-Z77X.sh detects if your CPU is overclocked, and uses the maximum Turbo Boost frequency when generating the CPU PM SSDT. XNU CPU Power Management is also enabled by the SSDT (with an accompanying kernel patch, under `KernelToPatch` in config.plist).
 
-Make sure that you pay attention to all of the steps in the wiki articles - they are crucial if you would like to get everything working properly.
+### Kexts
+[**AppleALC**](https://github.com/vit9696/AppleALC) is a patcher by [vit9696](https://github.com/vit9696) that enables support for non-native audio codecs (such as the Realtek and VIA codecs found on Gigabyte Z77 motherboards).
+[**AtherosE2200Ethernet**](https://github.com/Mieze/AtherosE2200Ethernet) by [Mieze](https://github.com/Mieze) is a macOS port of the Linux ALX driver , supporting Qualcomm Atheros AR816x and newer NICs.
+[**CoreDisplayFixup**]
 
+### Additional support
 If your motherboard is not supported by the script and you would like to help me add support, please create an issue and attach an [IORegistryExplorer](https://github.com/toleda/audio_ALCInjection/blob/master/IORegistryExplorer_v2.1.zip?raw=true) dump. I am looking for IOReg dumps from the following motherboards:
-- GA-Z77X-D3H
 - GA-Z77X-UD4H
 - GA-Z77X-UD4 TH
 - GA-Z77X-UP7
