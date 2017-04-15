@@ -3,8 +3,8 @@ Before installing macOS, you should properly configure your UEFI to ensure maxim
 ### Recommended UEFI Configuration
  - M.I.T.
    - Advanced Frequency Settings
-     - CPU/PCIe Base Clock: **100.05 MHz**
-     - Extreme Memory Profile (X.M.P): **Profile1** *(if available)* 
+     - CPU/PCIe Base Clock: **100.00 MHz**
+     - Extreme Memory Profile (X.M.P): **Profile 1** *(if available)* 
      - Advanced CPU Core Features
        - Internal CPU PLL Overvoltage: **Disabled**
  - BIOS Features
