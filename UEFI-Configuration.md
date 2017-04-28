@@ -7,7 +7,7 @@ Before installing macOS, you should properly configure your UEFI to ensure maxim
      - Advanced CPU Core Features
        - Internal CPU PLL Overvoltage: **Disabled**
  - BIOS Features
-   - Fast Boot: **Enabled** *(if supported/requires UEFI VBIOS)*
+   - Fast Boot: **Enabled** *(if supported/requires UEFI GOP VBIOS)*
    - Windows 8 Features/OS Type: **Windows 8**
    - Secure Boot: **Disabled**
  - Peripherals
