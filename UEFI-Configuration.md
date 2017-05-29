@@ -6,6 +6,7 @@ Before installing macOS, you should properly configure your UEFI to ensure maxim
      - Extreme Memory Profile (X.M.P): **Profile 1** *(if available)* 
      - Advanced CPU Core Features
        - Internal CPU PLL Overvoltage: **Disabled**
+         - **Note**: Enabling this will cause issues with sleep, causing the infamous "Disk Not Ejected Properly" error.
  - BIOS Features
    - Fast Boot: **Enabled** *(if supported/requires UEFI GOP VBIOS)*
    - Windows 8 Features/OS Type: **Windows 8**
